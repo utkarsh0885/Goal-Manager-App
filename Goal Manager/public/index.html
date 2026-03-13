@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goal Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎯 Goal Manager</h1>
+            <p>Track and achieve your goals</p>
+        </header>
+
+        <!-- Add Goal Form -->
+        <div class="form-container">
+            <h2 id="form-title">Add New Goal</h2>
+            <form id="goal-form">
+                <div class="form-group">
+                    <label for="goal-title">Goal Title *</label>
+                    <input
+                        type="text"
+                        id="goal-title"
+                        placeholder="Enter your goal title"
+                        required
+                    >
+                </div>
+                <div class="form-group">
+                    <label for="goal-description">Description</label>
+                    <textarea
+                        id="goal-description"
+                        rows="4"
+                        placeholder="Describe your goal (optional)"
+                    ></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary" id="submit-btn">Add Goal</button>
+                    <button type="button" class="btn btn-secondary" id="cancel-btn" style="display: none;">Cancel</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Goals List -->
+        <div class="goals-section">
+            <h2>Your Goals</h2>
+            <div id="goals-list" class="goals-list">
+                <!-- Goals will be rendered here -->
+            </div>
+            <div id="empty-state" class="empty-state">
+                <p>No goals yet. Start by adding your first goal!</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

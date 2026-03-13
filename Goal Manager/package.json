@@ -1,0 +1,21 @@
+{
+  "name": "goal-manager",
+  "version": "1.0.0",
+  "description": "A simple goal manager web application",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "echo 'Build successful - no build step needed for this app'"
+  },
+  "keywords": ["goals", "manager", "express", "supabase"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  }
+}
